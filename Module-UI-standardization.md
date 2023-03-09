@@ -34,3 +34,6 @@
 # Exporting data
 * TODO - visit in detail about how to export sections and download results to be used outside of the shiny interface
 * Every plot should be downloadable, every table should be exportable to csv - make the process of generating papers and reports as streamlined as possible
+
+# Rmarkdown reports
+Objective: Every page view should be exportable to a report (imagine a super long document with 1000 appendices)
