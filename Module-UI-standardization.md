@@ -30,6 +30,9 @@
 * Avoid orange background with blue text
 * plot colour schemes
 
+# Plots
+Avoid use of ggigraph
+Plotly plots are good but test it don't just use the auto conversion from ggplotly it often breaks.
 
 # Exporting data
 * TODO - visit in detail about how to export sections and download results to be used outside of the shiny interface
