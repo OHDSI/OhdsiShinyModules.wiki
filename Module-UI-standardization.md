@@ -27,6 +27,7 @@
 
 # Colouring
 * Use ohdsi colour pallet
+   + [OHDSI Web Development Style Guide](https://www.ohdsi.org/web/wiki/doku.php?id=development:style_guide)
 * Avoid orange background with blue text
 * plot colour schemes
 
